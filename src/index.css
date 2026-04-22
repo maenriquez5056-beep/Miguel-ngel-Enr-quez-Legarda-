@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-inverse-primary: #005eb5;
+  --color-on-tertiary: #370054;
+  --color-on-primary-fixed: #000000;
+  --color-primary-fixed: #60a1ff;
+  --color-tertiary-fixed-dim: #d082ff;
+  --color-on-error: #490013;
+  --color-secondary-dim: #9592ff;
+  --color-inverse-surface: #fbf8ff;
+  --color-secondary-fixed: #d0cdff;
+  --color-primary-container: #60a1ff;
+  --color-primary-fixed-dim: #5194f1;
+  --color-background: #050833;
+  --color-tertiary-container: #c365fc;
+  --color-on-background: #e4e3ff;
+  --color-surface-container-high: #141851;
+  --color-on-tertiary-container: #1d0030;
+  --color-tertiary-dim: #cd7aff;
+  --color-on-surface-variant: #a4a7da;
+  --color-outline: #6f72a1;
+  --color-surface-container: #0f1347;
+  --color-error-dim: #d73357;
+  --color-on-primary-fixed-variant: #002c5a;
+  --color-on-primary: #002e5e;
+  --color-surface-container-low: #090c3d;
+  --color-secondary-fixed-dim: #c0bdff;
+  --color-secondary-container: #3b35a7;
+  --color-on-error-container: #ffb2b9;
+  --color-on-primary-container: #002249;
+  --color-error: #ff6e84;
+  --color-surface-variant: #1a1e5b;
+  --color-on-secondary-container: #cecbff;
+  --color-secondary: #9592ff;
+  --color-surface-container-highest: #1a1e5b;
+  --color-tertiary: #cd7aff;
+  --color-on-secondary-fixed-variant: #4640b1;
+  --color-on-secondary: #130076;
+  --color-surface-tint: #7cafff;
+  --color-primary-dim: #5d9ffd;
+  --color-inverse-on-surface: #4e517e;
+  --color-surface-dim: #050833;
+  --color-on-surface: #e4e3ff;
+  --color-error-container: #a70138;
+  --color-tertiary-fixed: #d996ff;
+  --color-primary: #7cafff;
+  --color-surface-bright: #1f2466;
+  --color-surface-container-lowest: #000000;
+  --color-on-secondary-fixed: #271d95;
+  --color-surface: #050833;
+  --color-outline-variant: #414470;
+  --color-on-tertiary-fixed-variant: #5c008a;
+  --color-on-tertiary-fixed: #2a0043;
+
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+}
+
+body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: 'Manrope', sans-serif;
+    overflow-x: hidden;
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-filled {
+    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Base custom classes from the raw HTMLs */
+.nebula-gradient {
+    background: radial-gradient(circle at 50% 50%, rgba(124, 175, 255, 0.1) 0%, rgba(5, 8, 51, 1) 70%);
+}
+.node-connector {
+    background-image: repeating-linear-gradient(90deg, #6f72a1, #6f72a1 4px, transparent 4px, transparent 10px);
+    opacity: 0.2;
+}
+.glass-panel {
+    background: rgba(31, 36, 102, 0.4);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+.profile-grad {
+    background: linear-gradient(135deg, #7cafff 0%, #9592ff 100%);
+}
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 240px;
+    gap: 1.5rem;
+}
+.glass-node {
+    background: rgba(31, 36, 102, 0.4);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(111, 114, 161, 0.15);
+}
+@media (max-width: 768px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+    grid-auto-rows: min-content;
+  }
+}
+.nebula-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 2rem;
+}
+.bento-card {
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.4s ease;
+}
+.bento-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 25px rgba(149, 146, 255, 0.25);
+}
